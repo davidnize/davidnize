@@ -6,12 +6,15 @@ I'm striving to become a full-stack developer.
 - HTML
 - CSS
 - JavaScript
+- React
 - Node.js & Express
 - PostgreSQL
 
 **Currently learning:**
-- React
 - Go
+
+**Open Source Contributions**
+- Contributed to [christinsong.app](https://github.com/Faith-UnFeigned/cis-web).
 
 ### How to reach me
 - **X:** https://x.com/_david_nize
